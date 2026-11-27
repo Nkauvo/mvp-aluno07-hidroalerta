@@ -64,6 +64,6 @@ npx cap add android   # na primeira vez
 npx cap sync
 npx cap open android
 ```
-<img width="125" height="545" alt="unnamed (2)" src="https://github.com/user-attachments/assets/519ff024-901e-41af-b2ea-f96118d566a0" />
-<img width="125" height="545" alt="unnamed (1)" src="https://github.com/user-attachments/assets/ee12e01c-6b7d-41fc-857f-6c0e51cdde59" />
-<img width="125" height="545" alt="unnamed" src="https://github.com/user-attachments/assets/eccbe238-dc80-49e9-b6d8-57a637b62fef" />
+<img width="325" height="545" alt="unnamed (2)" src="https://github.com/user-attachments/assets/519ff024-901e-41af-b2ea-f96118d566a0" />
+<img width="325" height="545" alt="unnamed (1)" src="https://github.com/user-attachments/assets/ee12e01c-6b7d-41fc-857f-6c0e51cdde59" />
+<img width="325" height="545" alt="unnamed" src="https://github.com/user-attachments/assets/eccbe238-dc80-49e9-b6d8-57a637b62fef" />
