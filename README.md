@@ -29,7 +29,11 @@ create table registros_agua (
 ## 5. Checklist Aula 17 (Kickoff)
 - [x] Protótipo das telas principais desenhado (Thumb Zone) — [`docs/prototipo-thumb-zone.md`](docs/prototipo-thumb-zone.md)
 - [x] Projeto React + Vite + Tailwind + Capacitor inicializado
-- [ ] Repositório `mvp-aluno07-hidroalerta` público e sincronizado no GitHub *(commit local preparado; falta apenas criar o remoto público no GitHub e fazer o push)*
+- [x] Repositório `mvp-aluno07-hidroalerta` público e sincronizado no GitHub
+
+## Download do APK (Android)
+- Arquivo no repositório: [`apk/HidroAlerta-Diario.apk`](apk/HidroAlerta-Diario.apk)
+- Download direto para celular: [Baixar HidroAlerta-Diario.apk](https://github.com/Nkauvo/mvp-aluno07-hidroalerta/raw/main/apk/HidroAlerta-Diario.apk)
 
 ## Stack & Dependências
 - **Frontend:** React 19 + Vite + Tailwind CSS v4 + Lucide Icons
